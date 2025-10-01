@@ -2,7 +2,7 @@ import React from 'react'
 const Footer = () => {
   return (
    
-  <fotter className="h-[80vh] w-[100%] border-2 border-red-800 bg-gray-100">
+  <fotter className="h-[80vh] w-[100%] border-2 border-red-800 bg-gray-200">
        <div className="h-[50vh] w-[80%] flex flex-col items-srt ml-[20vh]">
             <div className="flex gap-2 ">           
          <h1 className="text-gray-400 text-lg">Questions?</h1>

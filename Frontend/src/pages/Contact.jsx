@@ -20,7 +20,7 @@ function Contact() {
 
   return (
      
-    <section className="py-20 px-6 bg-white text-center">
+    <section className="py-20 px-6 bg-gray-200 text-center">
       <h2 className="text-3xl font-bold mb-6">Contact Us</h2>
       <p className="text-gray-600 mb-8">We would love to hear from you!</p>
       
